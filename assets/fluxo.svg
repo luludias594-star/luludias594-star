@@ -27,8 +27,8 @@
   <g clip-path="url(#r)">
     <rect width="1280" height="380" fill="url(#bg)"/>
 
-    <text x="60" y="58" class="k">MULTIFLOW AI · COMO EU AUTOMATIZO</text>
-    <text x="60" y="88" class="h">Do e-mail do cliente ao chamado certo, sem intervenção manual</text>
+    <text x="60" y="58" class="k">EM DESENVOLVIMENTO · PROPOSTA DE MELHORIA</text>
+    <text x="60" y="88" class="h">Automação para o time de operações: menos trabalho manual, mais padrão</text>
 
     <!-- connectors -->
     <path id="c1" class="flow" d="M330 175 H370"/>
@@ -46,26 +46,26 @@
     <g>
       <rect x="60" y="120" width="270" height="110" rx="16" fill="url(#node)" stroke="#3b2f78"/>
       <text x="84" y="164" class="t">Entrada</text>
-      <text x="84" y="190" class="s">Caixa de e-mail do suporte</text>
-      <text x="84" y="210" class="s">e histórico de chamados</text>
+      <text x="84" y="190" class="s">Demandas que chegam</text>
+      <text x="84" y="210" class="s">por e-mail e outros canais</text>
     </g>
     <g>
       <rect x="370" y="120" width="250" height="110" rx="16" fill="url(#node)" stroke="#3b2f78"/>
       <text x="394" y="164" class="t">Python</text>
-      <text x="394" y="190" class="s">Limpeza, filtros e regras</text>
-      <text x="394" y="210" class="s">sem duplicar demandas</text>
+      <text x="394" y="190" class="s">Organiza e padroniza</text>
+      <text x="394" y="210" class="s">sem duplicar pedidos</text>
     </g>
     <g>
       <rect x="660" y="120" width="250" height="110" rx="16" fill="url(#hl)"/>
-      <text x="684" y="164" class="t">Claude no Azure</text>
+      <text x="684" y="164" class="t">IA no Azure</text>
       <text x="684" y="190" class="s" fill="#ede9fe" style="fill:#ede9fe">Classifica, resume e</text>
-      <text x="684" y="210" class="s" style="fill:#ede9fe">sugere a solução (RAG)</text>
+      <text x="684" y="210" class="s" style="fill:#ede9fe">sugere próximos passos</text>
     </g>
     <g>
       <rect x="950" y="120" width="270" height="110" rx="16" fill="url(#node)" stroke="#3b2f78"/>
-      <text x="974" y="164" class="t">Azure DevOps</text>
-      <text x="974" y="190" class="s">Ticket aberto na fila certa,</text>
-      <text x="974" y="210" class="s">com prioridade e contexto</text>
+      <text x="974" y="164" class="t">Equipe certa</text>
+      <text x="974" y="190" class="s">Tarefa encaminhada com</text>
+      <text x="974" y="210" class="s">prioridade e contexto</text>
     </g>
 
     <!-- languages flow -->
