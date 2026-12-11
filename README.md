@@ -105,7 +105,11 @@ Gosto de ter a ideia e fazer acontecer: estou desenvolvendo uma proposta de auto
 
 ## Foco atual
 
-`Dados` · `IA aplicada` · `Engenharia de Dados` · `Automação com IA` · `Banco de Dados` · `Python` · `Integrações`
+`Dados e IA` · `Automação com IA` · `Python` · `Integrações` · `Front-end`
+
+## Estudando agora
+
+`Engenharia de Dados` · `IA aplicada` · `Banco de Dados`
 
 ## Contribuições
 
