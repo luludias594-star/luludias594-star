@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Luísa Dias — Sistemas de Informação, Automação com IA e Desenvolvimento" width="100%" />
+  <img src="./assets/banner.svg" alt="Luísa Dias — Sistemas de Informação, Dados e IA" width="100%" />
 </p>
 
 <p align="center">
@@ -9,14 +9,14 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Sistemas+de+Informa%C3%A7%C3%A3o+na+UVA;Automa%C3%A7%C3%A3o+com+IA+e+Integra%C3%A7%C3%B5es;C+%7C+Python+%7C+JavaScript+%7C+HTML+%7C+CSS" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Sistemas+de+Informa%C3%A7%C3%A3o+na+UVA;Foco+em+Dados+e+IA;Automa%C3%A7%C3%A3o+com+IA+e+Integra%C3%A7%C3%B5es;C+%7C+Python+%7C+JavaScript+%7C+HTML+%7C+CSS" alt="Typing SVG" />
 </p>
 
 ## Sobre mim
 
 Estudante de **Sistemas de Informação** na **Universidade Veiga de Almeida (UVA)** e estagiária de TI. Comecei no suporte N1, N2 e helpdesk e hoje trabalho com automações e melhoria de processos.
 
-Gosto de ter a ideia e fazer acontecer: estou desenvolvendo uma proposta de automação com IA para tornar o trabalho do time de operações mais rápido e padronizado. Estou aprendendo **engenharia de dados, IA aplicada e banco de dados**, e sou fluente em inglês.
+Gosto de ter a ideia e fazer acontecer: estou desenvolvendo uma proposta de automação com IA para tornar o trabalho do time de operações mais rápido e padronizado. Meu foco agora é **dados e IA**: estou estudando engenharia de dados, IA aplicada e banco de dados, e sou fluente em inglês.
 
 ## Em desenvolvimento
 
@@ -100,14 +100,12 @@ Gosto de ter a ideia e fazer acontecer: estou desenvolvendo uma proposta de auto
 - **Cloud Fundamentals, Administration and Solution Architect** — FIAP (2026)
 - **Inteligência Artificial e Computacional** — FIAP (2026)
 - **Domine a IA com Gemini** — Santander Universidades (2026)
-- **Introduction to Cybersecurity** — Cisco Networking Academy (2026)
 - **Fundamentos de TI: Hardware e Software** — Fundação Bradesco (2026)
 - **Strategies Series (780h, certificado Top)** — YES! Idiomas
-- Participação na **Conferência Nacional de Prevenção e Combate às Ameaças Cibernéticas** — OAB-RJ (2026)
 
 ## Foco atual
 
-`Automação com IA` · `Integrações` · `Front-end` · `Back-end com Python` · `Banco de Dados` · `Cibersegurança` · `Engenharia de Dados`
+`Dados` · `IA aplicada` · `Engenharia de Dados` · `Automação com IA` · `Banco de Dados` · `Python` · `Integrações`
 
 ## Contribuições
 
