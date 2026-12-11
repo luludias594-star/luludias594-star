@@ -16,12 +16,12 @@
 
 Estudante de **Sistemas de Informação** na **Universidade Veiga de Almeida (UVA)** e estagiária de TI. Comecei no suporte N1, N2 e helpdesk e hoje trabalho com automações e melhoria de processos.
 
-Gosto de ter a ideia e fazer acontecer: estou desenvolvendo uma proposta de automação com IA para tornar o trabalho do time de operações mais rápido e padronizado. Meu foco agora é **dados e IA**: estou estudando engenharia de dados, IA aplicada e banco de dados, e sou fluente em inglês.
+Meu foco agora é **dados e IA**: estou estudando engenharia de dados, IA aplicada e banco de dados, e sou fluente em inglês.
 
-## Em desenvolvimento
+## Linguagens
 
 <p align="center">
-  <img src="./assets/fluxo.svg" alt="Proposta de melhoria para o time de operações: entrada de demandas, Python, IA no Azure e encaminhamento para a equipe certa" width="100%" />
+  <img src="./assets/fluxo.svg" alt="Linguagens: C, Python, JavaScript, C++, HTML e CSS" width="100%" />
 </p>
 
 ## Tech Stack
@@ -80,7 +80,6 @@ Gosto de ter a ideia e fazer acontecer: estou desenvolvendo uma proposta de auto
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| **Proposta de melhoria para o time de operações** *(em desenvolvimento)* | Automação com IA que recebe as demandas, organiza, classifica e encaminha cada uma para a equipe certa, com resumo e prioridade. Menos trabalho manual e mais padrão nos atendimentos. | Python · Microsoft Azure · Claude no Azure · Azure DevOps · RAG |
 | **[Plataforma de Finanças Pessoais](https://github.com/luludias594-star/personal-finance-dashboard)** | Aplicação full stack para controle financeiro com autenticação por token. | HTML · CSS · JavaScript · Python · FastAPI · SQLAlchemy · SQLite · JWT |
 | **TriplePlay — Snake Edition** | O mesmo jogo da cobrinha em 3 linguagens, com comparação de desempenho (FPS, frame time, latência de input, CPU e RAM). | Python/Pygame · C++/Raylib · JavaScript/Canvas |
 | **Loja Virtual de Eletrônicos** | Sistema em C com cálculo de frete por região e peso (trabalho em grupo). | C |
