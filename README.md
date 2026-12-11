@@ -126,14 +126,19 @@
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=luludias594-star&theme=onedark&no-frame=true&row=1&column=7&margin-w=8" alt="Trophies" />
+  <img src="https://github-trophies.vercel.app/?username=luludias594-star&theme=onedark&no-frame=true&row=1&column=7&margin-w=8" alt="Trophies" />
 </p>
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=luludias594-star&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luludias594-star&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Top Langs" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=luludias594-star&theme=tokyonight" alt="Profile Details" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=luludias594-star&theme=tokyonight" alt="GitHub Stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=luludias594-star&theme=tokyonight" alt="Linguagens por repositório" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=luludias594-star&theme=tokyonight" alt="Linguagens mais usadas" />
 </p>
 
 <p align="center">
