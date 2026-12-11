@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Luísa Dias — Sistemas de Informação, Infraestrutura e Automação com IA" width="100%" />
+  <img src="./assets/banner.svg" alt="Luísa Dias — Sistemas de Informação, Automação com IA e Desenvolvimento" width="100%" />
 </p>
 
 <p align="center">
@@ -9,19 +9,19 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Estagi%C3%A1ria+de+Infraestrutura+na+Multipagamentos;Automa%C3%A7%C3%A3o+com+IA+no+Azure;C+%7C+Python+%7C+JavaScript+%7C+HTML+%7C+CSS" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Sistemas+de+Informa%C3%A7%C3%A3o+na+UVA;Automa%C3%A7%C3%A3o+com+IA+e+Integra%C3%A7%C3%B5es;C+%7C+Python+%7C+JavaScript+%7C+HTML+%7C+CSS" alt="Typing SVG" />
 </p>
 
 ## Sobre mim
 
-Estagiária de **Infraestrutura** na **Multipagamentos** e estudante de **Sistemas de Informação** na **Universidade Veiga de Almeida (UVA)**. Comecei no suporte N1, N2 e helpdesk e hoje trabalho com recursos, automações e melhoria de projetos internos.
+Estudante de **Sistemas de Informação** na **Universidade Veiga de Almeida (UVA)** e estagiária de TI. Comecei no suporte N1, N2 e helpdesk e hoje trabalho com automações e melhoria de processos.
 
-Gosto de ter a ideia e fazer acontecer: idealizei e desenvolvi um bot que lê os e-mails do suporte, entende a demanda com IA e abre o chamado certo sozinho. Estou aprendendo **engenharia de dados, IA aplicada e banco de dados**, e sou fluente em inglês.
+Gosto de ter a ideia e fazer acontecer: estou desenvolvendo uma proposta de automação com IA para tornar o trabalho do time de operações mais rápido e padronizado. Estou aprendendo **engenharia de dados, IA aplicada e banco de dados**, e sou fluente em inglês.
 
-## Como eu automatizo
+## Em desenvolvimento
 
 <p align="center">
-  <img src="./assets/fluxo.svg" alt="Fluxo do Multiflow AI: entrada de e-mail, Python, Claude no Azure e Azure DevOps" width="100%" />
+  <img src="./assets/fluxo.svg" alt="Proposta de melhoria para o time de operações: entrada de demandas, Python, IA no Azure e encaminhamento para a equipe certa" width="100%" />
 </p>
 
 ## Tech Stack
@@ -52,7 +52,7 @@ Gosto de ter a ideia e fazer acontecer: idealizei e desenvolvi um bot que lê os
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 
-**Cloud, Infra e DevOps**
+**Cloud e DevOps**
 
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Azure Functions](https://img.shields.io/badge/Azure_Functions-0062AD?style=for-the-badge&logo=azurefunctions&logoColor=white)
@@ -80,7 +80,7 @@ Gosto de ter a ideia e fazer acontecer: idealizei e desenvolvi um bot que lê os
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| **Multiflow AI** *(profissional)* | Bot que lê a caixa de e-mail do suporte, classifica cada demanda com IA, evita duplicados e abre o chamado certo no Azure DevOps com resumo e sugestão de solução. Idealizado e desenvolvido por mim na Multipagamentos. | Python · Microsoft Azure · Claude no Azure · Azure DevOps (WIQL) · RAG · Pydantic · IMAP |
+| **Proposta de melhoria para o time de operações** *(em desenvolvimento)* | Automação com IA que recebe as demandas, organiza, classifica e encaminha cada uma para a equipe certa, com resumo e prioridade. Menos trabalho manual e mais padrão nos atendimentos. | Python · Microsoft Azure · Claude no Azure · Azure DevOps · RAG |
 | **[Plataforma de Finanças Pessoais](https://github.com/luludias594-star/personal-finance-dashboard)** | Aplicação full stack para controle financeiro com autenticação por token. | HTML · CSS · JavaScript · Python · FastAPI · SQLAlchemy · SQLite · JWT |
 | **TriplePlay — Snake Edition** | O mesmo jogo da cobrinha em 3 linguagens, com comparação de desempenho (FPS, frame time, latência de input, CPU e RAM). | Python/Pygame · C++/Raylib · JavaScript/Canvas |
 | **Loja Virtual de Eletrônicos** | Sistema em C com cálculo de frete por região e peso (trabalho em grupo). | C |
@@ -90,8 +90,8 @@ Gosto de ter a ideia e fazer acontecer: idealizei e desenvolvi um bot que lê os
 
 ## Experiência
 
-- **Multipagamentos** — Estagiária de Infraestrutura *(atual)*
-  Automações, recursos de infraestrutura e melhoria de projetos internos.
+- **Multipagamentos** — Estagiária de TI *(atual)*
+  Automações e melhoria de processos.
 - **Multipagamentos** — Jovem Aprendiz em TI (Suporte N1, N2 e Helpdesk) · *desde fev/2026*
   Triagem e direcionamento de chamados no Azure DevOps, hardware, formatação, antivírus, controle de acessos, backups e automação de tarefas com IA.
 
