@@ -1,89 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="150" viewBox="0 0 1280 150">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b0a18"/>
-      <stop offset="1" stop-color="#17112f"/>
-    </linearGradient>
-    <linearGradient id="node" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#211a45"/>
-      <stop offset="1" stop-color="#171233"/>
-    </linearGradient>
-    <linearGradient id="hl" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#8b5cf6"/>
-      <stop offset="1" stop-color="#6366f1"/>
-    </linearGradient>
-    <clipPath id="r"><rect width="1280" height="380" rx="18"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0a18"/><stop offset="1" stop-color="#17112f"/></linearGradient>
+    <clipPath id="r"><rect width="1280" height="150" rx="18"/></clipPath>
   </defs>
   <style>
     text { font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif; }
-    .t { fill: #ffffff; font-size: 19px; font-weight: 700; }
-    .s { fill: #a9a6c6; font-size: 14px; }
-    .h { fill: #ffffff; font-size: 22px; font-weight: 800; }
-    .k { fill: #8b86b3; font-size: 13px; font-weight: 700; letter-spacing: 2px; }
-    .c { fill: #ddd6fe; font-size: 15px; font-weight: 700; }
-    .flow { fill: none; stroke: #7c5cd6; stroke-width: 3; stroke-dasharray: 7 9; animation: d 1.4s linear infinite; }
+    .c { fill: #ddd6fe; font-size: 17px; font-weight: 700; }
+    .flow { fill: none; stroke: #4c3d91; stroke-width: 3; stroke-dasharray: 7 9; animation: d 1.4s linear infinite; }
     @keyframes d { to { stroke-dashoffset: -32 } }
   </style>
   <g clip-path="url(#r)">
-    <rect width="1280" height="380" fill="url(#bg)"/>
-
-    <text x="60" y="58" class="k">EM DESENVOLVIMENTO · PROPOSTA DE MELHORIA</text>
-    <text x="60" y="88" class="h">Automação para o time de operações: menos trabalho manual, mais padrão</text>
-
-    <!-- connectors -->
-    <path id="c1" class="flow" d="M330 175 H370"/>
-    <path id="c2" class="flow" d="M620 175 H660"/>
-    <path id="c3" class="flow" d="M910 175 H950"/>
-    <path id="all" d="M200 175 H1080" fill="none" stroke="none"/>
-
-    <!-- moving packet -->
+    <rect width="1280" height="150" fill="url(#bg)"/>
+    <path id="ln" class="flow" d="M110 75 H1170"/>
     <circle r="7" fill="#22d3ee">
-      <animateMotion dur="4s" repeatCount="indefinite"><mpath href="#all"/></animateMotion>
-      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.92;1" dur="4s" repeatCount="indefinite"/>
+      <animateMotion dur="5s" repeatCount="indefinite"><mpath href="#ln"/></animateMotion>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.06;0.94;1" dur="5s" repeatCount="indefinite"/>
     </circle>
-
-    <!-- nodes -->
-    <g>
-      <rect x="60" y="120" width="270" height="110" rx="16" fill="url(#node)" stroke="#3b2f78"/>
-      <text x="84" y="164" class="t">Entrada</text>
-      <text x="84" y="190" class="s">Demandas que chegam</text>
-      <text x="84" y="210" class="s">por e-mail e outros canais</text>
-    </g>
-    <g>
-      <rect x="370" y="120" width="250" height="110" rx="16" fill="url(#node)" stroke="#3b2f78"/>
-      <text x="394" y="164" class="t">Python</text>
-      <text x="394" y="190" class="s">Organiza e padroniza</text>
-      <text x="394" y="210" class="s">sem duplicar pedidos</text>
-    </g>
-    <g>
-      <rect x="660" y="120" width="250" height="110" rx="16" fill="url(#hl)"/>
-      <text x="684" y="164" class="t">IA no Azure</text>
-      <text x="684" y="190" class="s" fill="#ede9fe" style="fill:#ede9fe">Classifica, resume e</text>
-      <text x="684" y="210" class="s" style="fill:#ede9fe">sugere próximos passos</text>
-    </g>
-    <g>
-      <rect x="950" y="120" width="270" height="110" rx="16" fill="url(#node)" stroke="#3b2f78"/>
-      <text x="974" y="164" class="t">Equipe certa</text>
-      <text x="974" y="190" class="s">Tarefa encaminhada com</text>
-      <text x="974" y="210" class="s">prioridade e contexto</text>
-    </g>
-
-    <!-- languages flow -->
-    <text x="60" y="290" class="k">LINGUAGENS</text>
-    <path class="flow" d="M100 330 H1100" style="stroke:#3b2f78"/>
-    <g>
-      <rect x="60" y="312" width="80" height="36" rx="18" fill="#1d1640" stroke="#4c3d91"/>
-      <text x="100" y="335" class="c" text-anchor="middle">C</text>
-      <rect x="240" y="312" width="100" height="36" rx="18" fill="#1d1640" stroke="#4c3d91"/>
-      <text x="290" y="335" class="c" text-anchor="middle">Python</text>
-      <rect x="440" y="312" width="124" height="36" rx="18" fill="#1d1640" stroke="#4c3d91"/>
-      <text x="502" y="335" class="c" text-anchor="middle">JavaScript</text>
-      <rect x="664" y="312" width="94" height="36" rx="18" fill="#1d1640" stroke="#4c3d91"/>
-      <text x="711" y="335" class="c" text-anchor="middle">C++</text>
-      <rect x="858" y="312" width="94" height="36" rx="18" fill="#1d1640" stroke="#4c3d91"/>
-      <text x="905" y="335" class="c" text-anchor="middle">HTML</text>
-      <rect x="1052" y="312" width="94" height="36" rx="18" fill="#1d1640" stroke="#4c3d91"/>
-      <text x="1099" y="335" class="c" text-anchor="middle">CSS</text>
-    </g>
+    <rect x="76.5" y="53" width="67" height="44" rx="22" fill="#1d1640" stroke="#7c5cd6" stroke-width="2"/>
+    <text x="110" y="81" class="c" text-anchor="middle">C</text>
+    <rect x="261.0" y="53" width="122" height="44" rx="22" fill="#1d1640" stroke="#7c5cd6" stroke-width="2"/>
+    <text x="322" y="81" class="c" text-anchor="middle">Python</text>
+    <rect x="451.0" y="53" width="166" height="44" rx="22" fill="#1d1640" stroke="#7c5cd6" stroke-width="2"/>
+    <text x="534" y="81" class="c" text-anchor="middle">JavaScript</text>
+    <rect x="701.5" y="53" width="89" height="44" rx="22" fill="#1d1640" stroke="#7c5cd6" stroke-width="2"/>
+    <text x="746" y="81" class="c" text-anchor="middle">C++</text>
+    <rect x="908.0" y="53" width="100" height="44" rx="22" fill="#1d1640" stroke="#7c5cd6" stroke-width="2"/>
+    <text x="958" y="81" class="c" text-anchor="middle">HTML</text>
+    <rect x="1125.5" y="53" width="89" height="44" rx="22" fill="#1d1640" stroke="#7c5cd6" stroke-width="2"/>
+    <text x="1170" y="81" class="c" text-anchor="middle">CSS</text>
   </g>
 </svg>
